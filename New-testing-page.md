@@ -1,6 +1,6 @@
-[//]: # "menu: wiki"
-[//]: # "wikiPageName: New-testing-page"
-[//]: # "title: New testing page"
-[//]: # "layout: documentation"
+[//]: # "title: Testing"
+[//]: # "ordering: 3"
+[//]: # "header: 0"
+[//]: # "secondary_ordering: 1"
 
 Testing Page
