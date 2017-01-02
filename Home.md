@@ -1,6 +1,6 @@
-[//]: # "title: A NEW PAGE"
-[//]: # "ordering: 1"
-[//]: # "header: 1"
+[comment]: <> "title: A NEW PAGE"
+[comment]: <> "ordering: 1"
+[comment]: <> "header: 1"
 
 Welcome to the hello wiki!
 
