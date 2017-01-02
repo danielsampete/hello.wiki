@@ -1,3 +1,5 @@
+[//]: # "title: A NEW PAGE"
+
 Welcome to the hello wiki!
 
 `TEsT CODE BLOCK`
